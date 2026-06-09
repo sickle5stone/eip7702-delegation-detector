@@ -1,0 +1,41 @@
+[
+  {
+    "account": "0x20bc58eb1d04b2bfd2f146cb4e89217459e792b2",
+    "rpc": "https://mainnet.base.org",
+    "code": "0xef01000000fb7702036ff9f76044a501ac1aa74cbab16b",
+    "isDelegated": true,
+    "delegate": "0x0000fb7702036ff9f76044a501ac1aa74cbab16b",
+    "implementation": "UniversalGaslessDelegate (ERC-7579, Base)",
+    "isMetaMask": false,
+    "isAlchemy": false,
+    "isOKX": false,
+    "isPlainEOA": false,
+    "isRegularContract": false
+  },
+  {
+    "account": "0x0e123cab4c3f59eb0d0b506982a618dd95479db4",
+    "rpc": "https://mainnet.base.org",
+    "code": "0x",
+    "isDelegated": false,
+    "delegate": null,
+    "implementation": null,
+    "isMetaMask": false,
+    "isAlchemy": false,
+    "isOKX": false,
+    "isPlainEOA": true,
+    "isRegularContract": false
+  },
+  {
+    "account": "0xaf66bdc2909446cc44e4c7b1eb31c77039f6c8e6",
+    "rpc": "https://mainnet.base.org",
+    "code": "0x",
+    "isDelegated": false,
+    "delegate": null,
+    "implementation": null,
+    "isMetaMask": false,
+    "isAlchemy": false,
+    "isOKX": false,
+    "isPlainEOA": true,
+    "isRegularContract": false
+  }
+]
